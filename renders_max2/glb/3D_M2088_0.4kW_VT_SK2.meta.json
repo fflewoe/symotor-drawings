@@ -44,7 +44,7 @@
   "motorPlate": {
     "pos": [
       0.08941,
-      1.24307,
+      1.19648,
       0.30545
     ],
     "normal": [
@@ -57,10 +57,11 @@
       0,
       0
     ],
-    "width": 0.26,
-    "height": 0.1404,
-    "depth": 0.008,
-    "shape": "octagon"
+    "width": 0.39631,
+    "height": 0.21364,
+    "depth": 0.007,
+    "shape": "octagon",
+    "bossPitchMm": 55.5
   },
   "gearboxPlate": {
     "pos": [
