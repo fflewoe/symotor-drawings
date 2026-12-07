@@ -20,14 +20,19 @@
     "wt": "29kg",
     "brg": "6205ZZ/6205ZZ",
     "date": "26.12",
-    "sn": "26127477"
+    "sn": "26127477",
+    "ip": "IP 55",
+    "sf": "1.15"
   },
   "gearbox": {
     "model": "M2F153",
     "ratio": "1/30",
     "power": "1.5 kW",
     "date": "2026 . 12 .",
-    "lub": "Grease, NLGI 0 (EP)"
+    "lub": "Grease, NLGI 0 (EP)",
+    "fullModel": "M2153-2HP-30-HT-N-R000-M90-8",
+    "asPhone": "032-820-2839",
+    "lotCode": "SY2612"
   },
   "normSize": [
     1.1598,
@@ -38,43 +43,46 @@
   "terminalBoxSignX": -1,
   "motorPlate": {
     "pos": [
-      0.42589,
-      0.45989,
-      -0.49194
+      0.05124,
+      0.87725,
+      -0.38
     ],
     "normal": [
-      1,
       0,
+      1,
       0
     ],
     "up": [
+      -1,
       0,
-      1,
       0
     ],
-    "width": 0.33727,
-    "height": 0.20235,
-    "depth": 0.014
+    "width": 0.36,
+    "height": 0.1944,
+    "depth": 0.008,
+    "shape": "octagon"
   },
   "gearboxPlate": {
     "pos": [
-      0.25767,
-      0.97933,
-      0.44868
+      0.05124,
+      0.99837,
+      0.3
     ],
     "normal": [
-      0.25516,
-      0.9669,
-      0.00118
+      0,
+      0.99998,
+      0.00564
     ],
     "up": [
       0,
       0,
       -1
     ],
-    "width": 0.26624,
-    "height": 0.17228,
-    "depth": 0.013
+    "width": 0.2963,
+    "height": 0.14815,
+    "depth": 0.004,
+    "shape": "roundedRect"
   },
-  "vtFace": "RIGHT"
+  "vtFace": "TOP",
+  "axisX": 0.05124
 }

@@ -20,14 +20,19 @@
     "wt": "52kg",
     "brg": "6306ZZ/6206ZZ",
     "date": "26.12",
-    "sn": "26126756"
+    "sn": "26126756",
+    "ip": "IP 55",
+    "sf": "1.15"
   },
   "gearbox": {
     "model": "M2V172",
     "ratio": "1/30",
     "power": "3.7 kW",
     "date": "2026 . 12 .",
-    "lub": "Grease, NLGI 0 (EP)"
+    "lub": "Grease, NLGI 0 (EP)",
+    "fullModel": "M2172-5HP-30-VT-N-R000-M112-8",
+    "asPhone": "032-820-2839",
+    "lotCode": "SY2612"
   },
   "normSize": [
     1.1509,
@@ -38,9 +43,9 @@
   "terminalBoxSignX": -1,
   "motorPlate": {
     "pos": [
-      0,
-      1.54916,
-      0.25417
+      0.03047,
+      1.44,
+      0.29182
     ],
     "normal": [
       0,
@@ -52,15 +57,16 @@
       0,
       0
     ],
-    "width": 0.28053,
-    "height": 0.21,
-    "depth": 0.014
+    "width": 0.36,
+    "height": 0.1944,
+    "depth": 0.008,
+    "shape": "octagon"
   },
   "gearboxPlate": {
     "pos": [
-      0,
-      0.69796,
-      0.36934
+      0.03047,
+      0.67091,
+      0.36999
     ],
     "normal": [
       0,
@@ -72,9 +78,11 @@
       1,
       0
     ],
-    "width": 0.3,
-    "height": 0.16233,
-    "depth": 0.013
+    "width": 0.36,
+    "height": 0.1872,
+    "depth": 0.004,
+    "shape": "roundedRect"
   },
-  "vtFace": "+Z"
+  "vtFace": "+Z",
+  "axisX": 0.03047
 }

@@ -20,14 +20,19 @@
     "wt": "23kg",
     "brg": "6205ZZ/6205ZZ",
     "date": "26.12",
-    "sn": "26122798"
+    "sn": "26122798",
+    "ip": "IP 55",
+    "sf": "1.15"
   },
   "gearbox": {
     "model": "M2F135",
     "ratio": "1/30",
     "power": "1.5 kW",
     "date": "2026 . 12 .",
-    "lub": "Grease, NLGI 0 (EP)"
+    "lub": "Grease, NLGI 0 (EP)",
+    "fullModel": "M2135-2HP-30-HT-N-R000-M90-8",
+    "asPhone": "032-820-2839",
+    "lotCode": "SY2612"
   },
   "normSize": [
     1.1068,
@@ -38,33 +43,34 @@
   "terminalBoxSignX": -1,
   "motorPlate": {
     "pos": [
-      0.47217,
-      0.48,
-      -0.47582
+      0.09586,
+      0.8506,
+      -0.32
     ],
     "normal": [
-      1,
       0,
+      1,
       0
     ],
     "up": [
+      -1,
       0,
-      1,
       0
     ],
-    "width": 0.34719,
-    "height": 0.18432,
-    "depth": 0.014
+    "width": 0.36,
+    "height": 0.1944,
+    "depth": 0.008,
+    "shape": "octagon"
   },
   "gearboxPlate": {
     "pos": [
-      0.24895,
-      0.91115,
-      0.48112
+      0.09586,
+      0.91077,
+      0.45
     ],
     "normal": [
-      0.37879,
-      0.92548,
+      0,
+      1,
       0
     ],
     "up": [
@@ -72,9 +78,11 @@
       0,
       -1
     ],
-    "width": 0.26278,
-    "height": 0.17004,
-    "depth": 0.013
+    "width": 0.25621,
+    "height": 0.1281,
+    "depth": 0.004,
+    "shape": "roundedRect"
   },
-  "vtFace": "RIGHT"
+  "vtFace": "TOP",
+  "axisX": 0.09586
 }

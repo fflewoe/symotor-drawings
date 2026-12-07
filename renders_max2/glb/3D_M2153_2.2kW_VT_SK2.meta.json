@@ -20,14 +20,19 @@
     "wt": "34kg",
     "brg": "6206ZZ/6205ZZ",
     "date": "26.12",
-    "sn": "26124237"
+    "sn": "26124237",
+    "ip": "IP 55",
+    "sf": "1.15"
   },
   "gearbox": {
     "model": "M2V153",
     "ratio": "1/30",
     "power": "2.2 kW",
     "date": "2026 . 12 .",
-    "lub": "Grease, NLGI 0 (EP)"
+    "lub": "Grease, NLGI 0 (EP)",
+    "fullModel": "M2153-3HP-30-VT-N-R000-M100-8",
+    "asPhone": "032-820-2839",
+    "lotCode": "SY2612"
   },
   "normSize": [
     1.2065,
@@ -38,9 +43,9 @@
   "terminalBoxSignX": -1,
   "motorPlate": {
     "pos": [
-      0,
-      1.52482,
-      0.27343
+      0.05392,
+      1.44,
+      0.28939
     ],
     "normal": [
       0,
@@ -52,15 +57,16 @@
       0,
       0
     ],
-    "width": 0.29567,
-    "height": 0.21,
-    "depth": 0.014
+    "width": 0.36,
+    "height": 0.1944,
+    "depth": 0.008,
+    "shape": "octagon"
   },
   "gearboxPlate": {
     "pos": [
-      0,
-      0.6719,
-      0.34232
+      0.05392,
+      0.60529,
+      0.34376
     ],
     "normal": [
       0,
@@ -72,9 +78,11 @@
       1,
       0
     ],
-    "width": 0.3,
-    "height": 0.18016,
-    "depth": 0.013
+    "width": 0.36,
+    "height": 0.1872,
+    "depth": 0.004,
+    "shape": "roundedRect"
   },
-  "vtFace": "+Z"
+  "vtFace": "+Z",
+  "axisX": 0.05392
 }

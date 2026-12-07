@@ -20,14 +20,19 @@
     "wt": "6kg",
     "brg": "6201ZZ/6201ZZ",
     "date": "26.12",
-    "sn": "26128919"
+    "sn": "26128919",
+    "ip": "IP 55",
+    "sf": "1.15"
   },
   "gearbox": {
     "model": "M2F088",
     "ratio": "1/30",
     "power": "0.2 kW",
     "date": "2026 . 12 .",
-    "lub": "Grease, NLGI 0 (EP)"
+    "lub": "Grease, NLGI 0 (EP)",
+    "fullModel": "M2088-1/4HP-30-HT-N-R000-M63-8",
+    "asPhone": "032-820-2839",
+    "lotCode": "SY2612"
   },
   "normSize": [
     1.2098,
@@ -38,33 +43,34 @@
   "terminalBoxSignX": -1,
   "motorPlate": {
     "pos": [
-      0.45073,
-      0.46246,
-      -0.44088
+      0.08249,
+      0.79757,
+      -0.26
     ],
     "normal": [
-      1,
       0,
+      1,
       0
     ],
     "up": [
+      -1,
       0,
-      1,
       0
     ],
     "width": 0.36,
-    "height": 0.17583,
-    "depth": 0.014
+    "height": 0.1944,
+    "depth": 0.008,
+    "shape": "octagon"
   },
   "gearboxPlate": {
     "pos": [
-      0.33941,
-      0.89355,
-      0.45848
+      0.08249,
+      0.90873,
+      0.44
     ],
     "normal": [
-      0.32651,
-      0.94519,
+      0,
+      1,
       0
     ],
     "up": [
@@ -72,9 +78,11 @@
       0,
       -1
     ],
-    "width": 0.28,
-    "height": 0.18,
-    "depth": 0.013
+    "width": 0.29276,
+    "height": 0.14638,
+    "depth": 0.004,
+    "shape": "roundedRect"
   },
-  "vtFace": "RIGHT"
+  "vtFace": "TOP",
+  "axisX": 0.08249
 }

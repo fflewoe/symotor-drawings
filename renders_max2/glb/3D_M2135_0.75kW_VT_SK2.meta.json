@@ -20,14 +20,19 @@
     "wt": "17kg",
     "brg": "6204ZZ/6204ZZ",
     "date": "26.12",
-    "sn": "26123878"
+    "sn": "26123878",
+    "ip": "IP 55",
+    "sf": "1.15"
   },
   "gearbox": {
     "model": "M2V135",
     "ratio": "1/30",
     "power": "0.75 kW",
     "date": "2026 . 12 .",
-    "lub": "Grease, NLGI 0 (EP)"
+    "lub": "Grease, NLGI 0 (EP)",
+    "fullModel": "M2135-1HP-30-VT-N-R000-M80-8",
+    "asPhone": "032-820-2839",
+    "lotCode": "SY2612"
   },
   "normSize": [
     1.1286,
@@ -38,9 +43,9 @@
   "terminalBoxSignX": -1,
   "motorPlate": {
     "pos": [
-      0,
-      1.54017,
-      0.33019
+      0.04248,
+      1.2,
+      0.28583
     ],
     "normal": [
       0,
@@ -52,15 +57,16 @@
       0,
       0
     ],
-    "width": 0.28612,
-    "height": 0.21,
-    "depth": 0.014
+    "width": 0.36,
+    "height": 0.1944,
+    "depth": 0.008,
+    "shape": "octagon"
   },
   "gearboxPlate": {
     "pos": [
-      0,
-      0.68054,
-      0.38274
+      0.04248,
+      0.63228,
+      0.38339
     ],
     "normal": [
       0,
@@ -72,9 +78,11 @@
       1,
       0
     ],
-    "width": 0.3,
-    "height": 0.17517,
-    "depth": 0.013
+    "width": 0.35485,
+    "height": 0.18452,
+    "depth": 0.004,
+    "shape": "roundedRect"
   },
-  "vtFace": "+Z"
+  "vtFace": "+Z",
+  "axisX": 0.04248
 }

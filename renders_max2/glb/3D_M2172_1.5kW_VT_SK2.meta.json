@@ -20,14 +20,19 @@
     "wt": "39kg",
     "brg": "6205ZZ/6205ZZ",
     "date": "26.12",
-    "sn": "26122077"
+    "sn": "26122077",
+    "ip": "IP 55",
+    "sf": "1.15"
   },
   "gearbox": {
     "model": "M2V172",
     "ratio": "1/30",
     "power": "1.5 kW",
     "date": "2026 . 12 .",
-    "lub": "Grease, NLGI 0 (EP)"
+    "lub": "Grease, NLGI 0 (EP)",
+    "fullModel": "M2172-2HP-30-VT-N-R000-M90-8",
+    "asPhone": "032-820-2839",
+    "lotCode": "SY2612"
   },
   "normSize": [
     1.1594,
@@ -38,8 +43,8 @@
   "terminalBoxSignX": -1,
   "motorPlate": {
     "pos": [
-      0,
-      1.52,
+      0.00049,
+      1.44,
       0.23188
     ],
     "normal": [
@@ -52,15 +57,16 @@
       0,
       0
     ],
-    "width": 0.29867,
-    "height": 0.20204,
-    "depth": 0.014
+    "width": 0.36,
+    "height": 0.1944,
+    "depth": 0.008,
+    "shape": "octagon"
   },
   "gearboxPlate": {
     "pos": [
-      0,
-      0.72301,
-      0.39324
+      0.00049,
+      0.68792,
+      0.39323
     ],
     "normal": [
       0,
@@ -72,9 +78,11 @@
       1,
       0
     ],
-    "width": 0.3,
-    "height": 0.16417,
-    "depth": 0.013
+    "width": 0.36,
+    "height": 0.1872,
+    "depth": 0.004,
+    "shape": "roundedRect"
   },
-  "vtFace": "+Z"
+  "vtFace": "+Z",
+  "axisX": 0.00049
 }

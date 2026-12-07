@@ -20,14 +20,19 @@
     "wt": "6kg",
     "brg": "6201ZZ/6201ZZ",
     "date": "26.12",
-    "sn": "26127839"
+    "sn": "26127839",
+    "ip": "IP 55",
+    "sf": "1.15"
   },
   "gearbox": {
     "model": "M2V088",
     "ratio": "1/30",
     "power": "0.2 kW",
     "date": "2026 . 12 .",
-    "lub": "Grease, NLGI 0 (EP)"
+    "lub": "Grease, NLGI 0 (EP)",
+    "fullModel": "M2088-1/4HP-30-VT-N-R000-M63-8",
+    "asPhone": "032-820-2839",
+    "lotCode": "SY2612"
   },
   "normSize": [
     1.2366,
@@ -38,9 +43,9 @@
   "terminalBoxSignX": -1,
   "motorPlate": {
     "pos": [
-      0,
-      1.48153,
-      0.29083
+      0.06909,
+      1.2,
+      0.23127
     ],
     "normal": [
       0,
@@ -52,15 +57,16 @@
       0,
       0
     ],
-    "width": 0.3226,
-    "height": 0.21,
-    "depth": 0.014
+    "width": 0.36,
+    "height": 0.1944,
+    "depth": 0.008,
+    "shape": "octagon"
   },
   "gearboxPlate": {
     "pos": [
-      0,
-      0.64943,
-      0.33936
+      0.06909,
+      0.62666,
+      0.34046
     ],
     "normal": [
       0,
@@ -72,9 +78,11 @@
       1,
       0
     ],
-    "width": 0.3,
-    "height": 0.19,
-    "depth": 0.013
+    "width": 0.36,
+    "height": 0.1872,
+    "depth": 0.004,
+    "shape": "roundedRect"
   },
-  "vtFace": "+Z"
+  "vtFace": "+Z",
+  "axisX": 0.06909
 }
