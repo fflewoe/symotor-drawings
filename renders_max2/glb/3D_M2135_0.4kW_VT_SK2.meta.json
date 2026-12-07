@@ -1,0 +1,80 @@
+{
+  "stem": "3D_M2135_0.4kW_VT_SK2",
+  "fileName": "3D_M2135_0.4kW_VT_SK2.stp",
+  "frame": "M2135",
+  "gearboxModel": "M2V135",
+  "type": "VT",
+  "kw": "0.4",
+  "hp": "1/2HP",
+  "opt1": "i=5~75",
+  "ratio": "1/30",
+  "postTitle": "M2135_VT_0.4kW(1/2HP) : 직결형",
+  "motor": {
+    "kw": "0.4",
+    "hp": "1/2HP",
+    "code": "SK2G-0.4-4",
+    "frame": "71M",
+    "rpm": "1415/1700",
+    "amp": "2.3/1.3A",
+    "eff": "IE1 69/74%",
+    "wt": "14kg",
+    "brg": "6202ZZ/6202ZZ",
+    "date": "26.12",
+    "sn": "26126038"
+  },
+  "gearbox": {
+    "model": "M2V135",
+    "ratio": "1/30",
+    "power": "0.4 kW",
+    "date": "2026 . 12 .",
+    "lub": "Grease, NLGI 0 (EP)"
+  },
+  "normSize": [
+    1.1773,
+    2,
+    1.2639
+  ],
+  "scaleToNorm": 0.00541296,
+  "terminalBoxSignX": -1,
+  "motorPlate": {
+    "pos": [
+      0,
+      1.52164,
+      0.27252
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      -1,
+      0,
+      0
+    ],
+    "width": 0.29764,
+    "height": 0.21,
+    "depth": 0.014
+  },
+  "gearboxPlate": {
+    "pos": [
+      0,
+      0.69351,
+      0.42557
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "width": 0.3,
+    "height": 0.16629,
+    "depth": 0.013
+  },
+  "vtFace": "+Z"
+}

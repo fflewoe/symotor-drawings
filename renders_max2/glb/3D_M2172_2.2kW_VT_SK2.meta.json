@@ -1,0 +1,80 @@
+{
+  "stem": "3D_M2172_2.2kW_VT_SK2",
+  "fileName": "3D_M2172_2.2kW_VT_SK2.stp",
+  "frame": "M2172",
+  "gearboxModel": "M2V172",
+  "type": "VT",
+  "kw": "2.2",
+  "hp": "3HP",
+  "opt1": "i=5~75",
+  "ratio": "1/30",
+  "postTitle": "M2172_VT_2.2kW(3HP) : 직결형",
+  "motor": {
+    "kw": "2.2",
+    "hp": "3HP",
+    "code": "SK2G-2.2-4",
+    "frame": "100L",
+    "rpm": "1445/1740",
+    "amp": "9.0/5.2A",
+    "eff": "IE3 86.7%",
+    "wt": "44kg",
+    "brg": "6206ZZ/6205ZZ",
+    "date": "26.12",
+    "sn": "26128916"
+  },
+  "gearbox": {
+    "model": "M2V172",
+    "ratio": "1/30",
+    "power": "2.2 kW",
+    "date": "2026 . 12 .",
+    "lub": "Grease, NLGI 0 (EP)"
+  },
+  "normSize": [
+    1.1537,
+    2,
+    1.1981
+  ],
+  "scaleToNorm": 0.0037037,
+  "terminalBoxSignX": -1,
+  "motorPlate": {
+    "pos": [
+      0,
+      1.54583,
+      0.24651
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      -1,
+      0,
+      0
+    ],
+    "width": 0.28259,
+    "height": 0.21,
+    "depth": 0.014
+  },
+  "gearboxPlate": {
+    "pos": [
+      0,
+      0.70089,
+      0.37651
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "width": 0.3,
+    "height": 0.16089,
+    "depth": 0.013
+  },
+  "vtFace": "+Z"
+}

@@ -1,0 +1,80 @@
+{
+  "stem": "3D_M2153_0.75kW_VT_SK2",
+  "fileName": "3D_M2153_0.75kW_VT_SK2.stp",
+  "frame": "M2153",
+  "gearboxModel": "M2V153",
+  "type": "VT",
+  "kw": "0.75",
+  "hp": "1HP",
+  "opt1": "i=5~100",
+  "ratio": "1/30",
+  "postTitle": "M2153_VT_0.75kW(1HP) : 직결형",
+  "motor": {
+    "kw": "0.75",
+    "hp": "1HP",
+    "code": "SK2G-0.75-4",
+    "frame": "80M",
+    "rpm": "1430/1720",
+    "amp": "3.4/1.96A",
+    "eff": "IE3 82.5%",
+    "wt": "24kg",
+    "brg": "6204ZZ/6204ZZ",
+    "date": "26.12",
+    "sn": "26128557"
+  },
+  "gearbox": {
+    "model": "M2V153",
+    "ratio": "1/30",
+    "power": "0.75 kW",
+    "date": "2026 . 12 .",
+    "lub": "Grease, NLGI 0 (EP)"
+  },
+  "normSize": [
+    1.2781,
+    2,
+    1.3444
+  ],
+  "scaleToNorm": 0.00473373,
+  "terminalBoxSignX": -1,
+  "motorPlate": {
+    "pos": [
+      0,
+      1.5516,
+      0.27639
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      -1,
+      0,
+      0
+    ],
+    "width": 0.27901,
+    "height": 0.21,
+    "depth": 0.014
+  },
+  "gearboxPlate": {
+    "pos": [
+      0,
+      0.68454,
+      0.40237
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "width": 0.3,
+    "height": 0.16644,
+    "depth": 0.013
+  },
+  "vtFace": "+Z"
+}

@@ -1,0 +1,80 @@
+{
+  "stem": "3D_M2172_3.7kW_HT_SK2",
+  "fileName": "3D_M2172_3.7kW_HT_SK2.stp",
+  "frame": "M2172",
+  "gearboxModel": "M2F172",
+  "type": "HT",
+  "kw": "3.7",
+  "hp": "5HP",
+  "opt1": "i=5~30",
+  "ratio": "1/30",
+  "postTitle": "M2172_HT_3.7kW(5HP) : 직결형",
+  "motor": {
+    "kw": "3.7",
+    "hp": "5HP",
+    "code": "SK2G-3.7-4",
+    "frame": "112M",
+    "rpm": "1450/1745",
+    "amp": "14.2/8.2A",
+    "eff": "IE3 88.6%",
+    "wt": "52kg",
+    "brg": "6306ZZ/6206ZZ",
+    "date": "26.12",
+    "sn": "26127836"
+  },
+  "gearbox": {
+    "model": "M2F172",
+    "ratio": "1/30",
+    "power": "3.7 kW",
+    "date": "2026 . 12 .",
+    "lub": "Grease, NLGI 0 (EP)"
+  },
+  "normSize": [
+    1.1291,
+    1.1029,
+    2
+  ],
+  "scaleToNorm": 0.00363636,
+  "terminalBoxSignX": -1,
+  "motorPlate": {
+    "pos": [
+      0.43149,
+      0.46727,
+      -0.42451
+    ],
+    "normal": [
+      1,
+      0,
+      0
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "width": 0.36,
+    "height": 0.2056,
+    "depth": 0.014
+  },
+  "gearboxPlate": {
+    "pos": [
+      0.24872,
+      0.96315,
+      0.39236
+    ],
+    "normal": [
+      0.19773,
+      0.98026,
+      -0.00123
+    ],
+    "up": [
+      0,
+      0,
+      -1
+    ],
+    "width": 0.26705,
+    "height": 0.1728,
+    "depth": 0.013
+  },
+  "vtFace": "RIGHT"
+}

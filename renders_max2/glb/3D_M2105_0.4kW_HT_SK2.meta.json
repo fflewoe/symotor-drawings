@@ -1,0 +1,80 @@
+{
+  "stem": "3D_M2105_0.4kW_HT_SK2",
+  "fileName": "3D_M2105_0.4kW_HT_SK2.stp",
+  "frame": "M2105",
+  "gearboxModel": "M2F105",
+  "type": "HT",
+  "kw": "0.4",
+  "hp": "1/2HP",
+  "opt1": "i=5~100",
+  "ratio": "1/30",
+  "postTitle": "M2105_HT_0.4kW(1/2HP) : 직결형",
+  "motor": {
+    "kw": "0.4",
+    "hp": "1/2HP",
+    "code": "SK2G-0.4-4",
+    "frame": "71M",
+    "rpm": "1415/1700",
+    "amp": "2.3/1.3A",
+    "eff": "IE1 69/74%",
+    "wt": "9.5kg",
+    "brg": "6202ZZ/6202ZZ",
+    "date": "26.12",
+    "sn": "26122439"
+  },
+  "gearbox": {
+    "model": "M2F105",
+    "ratio": "1/30",
+    "power": "0.4 kW",
+    "date": "2026 . 12 .",
+    "lub": "Grease, NLGI 0 (EP)"
+  },
+  "normSize": [
+    1.1809,
+    1.0132,
+    2
+  ],
+  "scaleToNorm": 0.00597937,
+  "terminalBoxSignX": -1,
+  "motorPlate": {
+    "pos": [
+      0.47445,
+      0.49654,
+      -0.42939
+    ],
+    "normal": [
+      1,
+      0,
+      0
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "width": 0.36,
+    "height": 0.17928,
+    "depth": 0.014
+  },
+  "gearboxPlate": {
+    "pos": [
+      0.31181,
+      0.956,
+      0.4641
+    ],
+    "normal": [
+      0.45121,
+      0.8924,
+      -0.00597
+    ],
+    "up": [
+      0,
+      0,
+      -1
+    ],
+    "width": 0.25921,
+    "height": 0.16772,
+    "depth": 0.013
+  },
+  "vtFace": "RIGHT"
+}

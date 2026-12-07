@@ -1,0 +1,80 @@
+{
+  "stem": "3D_M2088_0.4kW_VT_SK2",
+  "fileName": "3D_M2088_0.4kW_VT_SK2.stp",
+  "frame": "M2088",
+  "gearboxModel": "M2V088",
+  "type": "VT",
+  "kw": "0.4",
+  "hp": "1/2HP",
+  "opt1": "i=5~100",
+  "ratio": "1/30",
+  "postTitle": "M2088_VT_0.4kW(1/2HP) : 직결형",
+  "motor": {
+    "kw": "0.4",
+    "hp": "1/2HP",
+    "code": "SK2G-0.4-4",
+    "frame": "71M",
+    "rpm": "1415/1700",
+    "amp": "2.3/1.3A",
+    "eff": "IE1 69/74%",
+    "wt": "7.1kg",
+    "brg": "6202ZZ/6202ZZ",
+    "date": "26.12",
+    "sn": "26125679"
+  },
+  "gearbox": {
+    "model": "M2V088",
+    "ratio": "1/30",
+    "power": "0.4 kW",
+    "date": "2026 . 12 .",
+    "lub": "Grease, NLGI 0 (EP)"
+  },
+  "normSize": [
+    1.221,
+    2,
+    1.0879
+  ],
+  "scaleToNorm": 0.00635963,
+  "terminalBoxSignX": -1,
+  "motorPlate": {
+    "pos": [
+      0,
+      1.43798,
+      0.33141
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      -1,
+      0,
+      0
+    ],
+    "width": 0.3497,
+    "height": 0.21,
+    "depth": 0.014
+  },
+  "gearboxPlate": {
+    "pos": [
+      0,
+      0.62509,
+      0.3229
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "width": 0.3,
+    "height": 0.19,
+    "depth": 0.013
+  },
+  "vtFace": "+Z"
+}
